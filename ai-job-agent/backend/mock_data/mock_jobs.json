@@ -1,0 +1,27 @@
+[
+  {
+    "job_id": "mock-job-1",
+    "title": "Frontend Engineer",
+    "company": "Acme",
+    "description": "Build UI with React/Next.js, TypeScript, performance and accessibility.",
+    "source": "mock",
+    "match_score": 92
+  },
+  {
+    "job_id": "mock-job-2",
+    "title": "Backend Engineer (Python)",
+    "company": "Globex",
+    "description": "FastAPI services, PostgreSQL, event-driven design with Pub/Sub.",
+    "source": "mock",
+    "match_score": 87
+  },
+  {
+    "job_id": "mock-job-3",
+    "title": "AI Engineer (NLP)",
+    "company": "Initech",
+    "description": "Embeddings, vector search (pgvector), and LLM application design.",
+    "source": "mock",
+    "match_score": 81
+  }
+]
+
